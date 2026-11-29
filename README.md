@@ -171,7 +171,7 @@ He cumplido con las pautas WCAG de la WAI, dividido en 4 principios (POUR), y la
 
 - Fuente: facilmente legible.
 
-### ¿Qué ocurre en tu código desde que pulsas el botón hasta que aparece la lista de usuarios?
+### ¿Qué ocurre en tu código desde que pulsas el botón hasta que aparece la lista de usuarios?
 
 1. Hook personalizado: al instanciar el componente Usuarios, se crea el hook personalizado, que contiene un vector de usuarios que comienza vacío. Por eso, al principio, no aparece ningún usuario por pantalla.
 
