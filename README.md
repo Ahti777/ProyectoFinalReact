@@ -1,8 +1,8 @@
 # PROYECTO 1.ª EVALUACIÓN INTERFACES
 
-![AppDesplegada](./src/assets/AppDesplegada.png)
+![AppDesplegada](./ProyectoFinal/src/assets/AppDesplegada.png)
 
-![AppSinDesplegar](./src/assets/AppSinDesplegar.png)
+![AppSinDesplegar](./ProyectoFinal/src/assets/AppSinDesplegar.png)
 
 ## Maquetación en Figma
 
@@ -12,11 +12,11 @@ Maquetación a través de Figma:
 
 ### App en Figma Sin Desplegar
 
-![appFigmaSinDesplegar](./src/assets/appFigmaSinDesplegar.png)
+![appFigmaSinDesplegar](./ProyectoFinal/src/assets/appFigmaSinDesplegar.png)
 
 ### App en Figma Desplegada
 
-![appFigmaDesplegada](./src/assets/appFigmaDesplegada.png)
+![appFigmaDesplegada](./ProyectoFinal/src/assets/appFigmaDesplegada.png)
 
 ## SECCIÓN 1: ¿Cómo arrancar el proyecto?
 
@@ -118,15 +118,15 @@ Cambie la lengua: esto permite que los lectores de texto lean un contenido u otr
 
 Modifiqué los contrastes de los botónes para que se adaptaran a  4,5:1.
 
-![WAVE_SinDesplegar](./src/assets/WAVE_SinDesplegar.png)
+![WAVE_SinDesplegar](./ProyectoFinal/src/assets/WAVE_SinDesplegar.png)
 
-![WAVE_Desplegado](./src/assets/WAVE_Desplegado.png)
+![WAVE_Desplegado](./ProyectoFinal/src/assets/WAVE_Desplegado.png)
 
 Después:
 Para arreglar estos avisos he cambiado el título a una etiqueta `<h1>`, el `<div>` de Usuarios lo he cambiado a `<main>` porque así le indico al lector dónde empieza el contenido de forma clara. Y, por último, se genera un texto alternativo para cada imagen dependiendo del nombre del usuario que posee la foto.
 
-![SinAvisosWave](./src/assets/SinAvisosWave.png)
-![SinAvisosDesplegadaWave](./src/assets/SinAvisosDesplegadaWave.png)
+![SinAvisosWave](./ProyectoFinal/src/assets/SinAvisosWave.png)
+![SinAvisosDesplegadaWave](./ProyectoFinal/src/assets/SinAvisosDesplegadaWave.png)
 
 ## SECCIÓN 5: PREGUNTAS
 ### ¿Qué criterio de usabilidad o accesibilidad has aplicado en tu prototipo y por qué elegiste esos controles y colores?
